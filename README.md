@@ -44,3 +44,5 @@ cargo run
 ***
 ### blog
 
+https://zenn.dev/knaka0209/scraps/404a6da79160d3
+
